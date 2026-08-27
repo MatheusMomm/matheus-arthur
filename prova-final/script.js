@@ -48,6 +48,7 @@ const btnEnviar = document.querySelector(".btnEnviar")
 
 btnEnviar.addEventListener("click", function(){
     verificar();
+    input.value = "";
 })
 
 const input = document.querySelector(".inputSenha")
@@ -55,6 +56,7 @@ const input = document.querySelector(".inputSenha")
 input.addEventListener("keydown", function(event){
     if (event.key === "Enter") {
         verificar();
+        input.value = "";
     }
 })
 
@@ -64,38 +66,47 @@ display = document.querySelector(".contador")
 
 
 function verificar() {
-    const input = document.querySelector(".inputSenha").value
+    const input = document.querySelector(".inputSenha").value;
 
     if(input.length === 5) {
 
-    for (let i = 0 ; i < 5 ; i++) {
-        let linha = board.children[contador]
-        tentativa = linha.children[i]
-        tentativa.textContent =  input[i]
+        let acertos = 0;
+    
+        for (let i = 0; i < 5; i++) {
+            let linha = board.children[contador];
+            tentativa = linha.children[i];
+            tentativa.textContent = input[i];
 
-        if(input[i] == palavraSorteada[i]){
-            tentativa.classList.add("certo");
+            if(input[i] == palavraSorteada[i]) {
+                tentativa.classList.add("certo");
+                acertos++;
+            }
+            else if(palavraSorteada.includes(input[i])) {
+                tentativa.classList.add("incerto");
+            }
         }
-            else if(palavraSorteada.includes(input[i])){
-            tentativa.classList.add("incerto");
+
+        if(acertos >= 5) {
+            modalVitoria();
         }
 
-      }
+        contador++;
+        display.textContent = contador;
 
-        contador ++;
+        if(contador >= 6) {
+            modalDerrota();
+        }
+      console.log(acertos)
 
-        display.textContent = contador ;
     }
-
-    const modal = document.querySelector(".modalDerrota");
-
-    if (contador >= 6){
-        modalDerrota ();
-    }
-
 }
 
 function modalDerrota() {
     const modal01 = document.querySelector(".modalDerrota");
     modal01.classList.add("is-active")
-}
+};
+
+function modalVitoria() {
+    const modal02 = document.querySelector(".modalVitoria")
+    modal02.classList.add("is-active");
+};
