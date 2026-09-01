@@ -12,7 +12,7 @@
     background-color: #081625;
     display: flex;
     flex-wrap: wrap;
-    padding: 5px;
+    padding: 2px;
     border-radius: 10px;
 }
 
@@ -87,10 +87,11 @@ p {
     position: absolute;
     left: 44%;
     top: 145px;
-    color: #9fb5c988;
+    color: #9fb5c9;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-weight: 50;
     font-size: 16px;
+    z-index: 2;
 }
 
 .btnTopo{
@@ -131,7 +132,7 @@ p {
 }
 
 .inputSenha {
-    width: 250px;
+    width: 230px;
     background-color: #06111F;
     border: 3px solid #2B4056;
     border-radius: 10px;
@@ -143,7 +144,7 @@ p {
 }
 
 .btnEnviar{
-    width: 250px;
+    width: 230px;
     padding: 5px;
     background-color: #2B4056;
     border: 4px solid #06111F;
@@ -164,16 +165,16 @@ p {
 
 
 .certo {
-    background-color: rgba(8, 243, 8, 0.623);
+    background-color: #238C49;
 }
 
 .incerto {
-    background-color: rgba(255, 255, 0, 0.575);
+    background-color:#CB9D21;
 }
 
 .contador {
     font-size: 50px;
-    color: rgba(8, 243, 8, 0.623);
+    color:  #238C49;
 }
 
 .fixo {
@@ -196,6 +197,7 @@ p {
     position: absolute;
     left: 0;
     top: 0;
+    z-index: 999;
 }
 
 .Img02 {
@@ -252,7 +254,7 @@ p {
     position: absolute;
     left: 0;
     top: 0;
-
+    z-index: 999;
 }
 
 .modalVitoria.is-active{
@@ -263,4 +265,132 @@ p {
 .tituloVitoria{
     color: rgb(0, 81, 255);
     font-size: 80px;
+}
+
+@media (max-width: 600px) {
+
+    .top {
+        height: 140px;
+        padding-top: 15px;
+        margin-bottom: 20px;
+        gap: 10px;
+    }
+
+    .topImg02 {
+        top: 15px;
+        left: 10%;
+        width: 70px;
+        height: 120px;
+    }
+
+    .topo {
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 170px;
+        padding: 8px;
+    }
+
+    .topo h2 {
+        font-size: 20px;
+    }
+
+    p {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 115px;
+        width: 250px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .btnTopo {
+        right: 5%;
+        top: 20px;
+        width: 35px;
+        height: 35px;
+        background-size: contain;
+    }
+
+
+    .board {
+        width: 230px;
+        padding: 5px;
+    }
+
+    .square {
+        width: 35px;
+        height: 35px;
+        border: 2px solid #2B4056;
+        border-radius: 8px;
+        margin-bottom: 7px;
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+
+    .linha {
+        font-size: 25px;
+    }
+
+
+    .boardTop {
+        width: 280px;
+        padding-top: 12px;
+        gap: 8px;
+    }
+
+    .inputSenha {
+        width: 210px;
+        font-size: 18px;
+        padding: 5px;
+    }
+
+    .btnEnviar {
+        width: 210px;
+        font-size: 18px;
+    }
+
+    .contador {
+        font-size: 40px;
+    }
+
+    .fixo {
+        font-size: 40px;
+    }
+
+
+    .modalDerrota {
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+    }
+
+    .Img02 {
+        width: 150px;
+        height: 220px;
+    }
+
+    .tituloDerrota {
+        font-size: 50px;
+        text-align: center;
+    }
+
+    .btnFechar {
+        right: 5%;
+        top: 25px;
+        width: 35px;
+        height: 35px;
+        background-size: contain;
+    }
+
+    .modalVitoria {
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+    }
+
+    .tituloVitoria {
+        font-size: 50px;
+        text-align: center;
+    }
 }
