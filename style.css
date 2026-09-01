@@ -100,7 +100,7 @@ p {
     top: 30px;
     width: 40px;
     height: 40px;
-    background-image: url(../prova-final/assets/return.png);
+    background-image: url(../matheus-arthur/assets/return.png);
     background-position: center;
     background-size: auto;
     cursor: pointer;
@@ -110,7 +110,7 @@ p {
 
 
 .btnTopo:hover {
-    background-image: url(../prova-final/assets/return-hover.png);
+    background-image: url(../matheus-arthur/assets/return-hover.png);
     background-position: center;
     background-size: auto;
 
@@ -188,7 +188,7 @@ p {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    background-image: url(../prova-final/assets/background-defeat.png);
+    background-image: url(../matheus-arthur/assets/background-defeat.png);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -215,7 +215,7 @@ p {
     top: 50px;
     width: 40px;
     height: 40px;
-    background-image: url(../prova-final/assets/close.png);
+    background-image: url(../matheus-arthur/assets/close.png);
     background-position: center;
     background-size: auto;
     cursor: pointer;
@@ -224,7 +224,7 @@ p {
 }
 
 .btnFechar:hover {
-    background-image: url(../prova-final/assets/close-hover.png);
+    background-image: url(../matheus-arthur/assets/close-hover.png);
     background-position: center;
     background-size: auto;
 
@@ -245,7 +245,7 @@ p {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    background-image: url(../prova-final/assets/background-victory.png);
+    background-image: url(../matheus-arthur/assets/background-victory.png);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
